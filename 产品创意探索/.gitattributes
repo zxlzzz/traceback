@@ -1,0 +1,3 @@
+# Both indexers compare the generated UTF-8 bytes, including line endings.
+问题库/README.md text eol=lf
+软件许愿池/去重.md text eol=lf

@@ -1,0 +1,4 @@
+interface:
+  display_name: "软创选题 · 找痛点"
+  short_description: "给软创找值得解决的真问题，尤其是国内年轻人业余爱好里的愿望"
+  default_prompt: "用 $problem-discovery 帮我给软创找找你觉得值得解决的真问题，怎么解决以后再聊。"

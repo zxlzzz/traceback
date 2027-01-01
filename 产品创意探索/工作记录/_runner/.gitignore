@@ -1,0 +1,9 @@
+# Local runs, assembled inputs and transient worker output
+/runs/*
+# Original writeup linked by 软件许愿池/20261229-224006-像素协作识字.md
+!/runs/20261229-224006-software-wish-1-acc2-msg.md
+/*assembled-prompt.md
+/*last-message.md
+/*last-run-meta.json
+/*.log
+/verify-out.md
