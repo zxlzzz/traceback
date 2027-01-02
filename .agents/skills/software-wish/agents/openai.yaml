@@ -1,4 +1,0 @@
-interface:
-  display_name: "找项目 · 许愿池"
-  short_description: "从真实活动和技术演示中构思软件新用法，核对实际价值、现有替代和自己的贡献"
-  default_prompt: "用 $software-wish 找一轮软创项目，讲清楚用户能多做成什么、我们想到了哪一步、今天的办法还差在哪。"
